@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FFF8F0;
+  --color-cream-dark: #F5E6D3;
+  --color-soft-pink: #F8D7DA;
+  --color-pink-light: #FFF0F2;
+  --color-chocolate: #5C4033;
+  --color-chocolate-light: #8E7060;
+  --color-chocolate-dark: #3D2B22;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #B8962E;
+  
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #E6D0C3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Override default build style limits */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  border: none;
+  background: #FFF8F0;
+}
+
+/* Custom Utility Classes */
+.glass-panel {
+  background: rgba(255, 248, 240, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(92, 64, 51, 0.08);
+}
+
+.luxury-shadow {
+  box-shadow: 0 12px 40px -12px rgba(92, 64, 51, 0.1);
+}
+
+.luxury-shadow-sm {
+  box-shadow: 0 4px 20px -6px rgba(92, 64, 51, 0.06);
+}
+
+.gold-glow {
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
+}
+
+.card-zoom {
+  overflow: hidden;
+}
+.card-zoom img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-zoom:hover img {
+  transform: scale(1.06);
+}
